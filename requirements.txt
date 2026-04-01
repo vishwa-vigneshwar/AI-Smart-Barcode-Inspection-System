@@ -1,0 +1,12 @@
+numpy==1.26.4
+opencv-python==4.8.0.76
+pyzbar==0.1.9
+easyocr==1.7.1
+openpyxl
+matplotlib
+polars
+psutil
+requests
+ultralytics-thop
+torch==2.2.2
+torchvision==0.17.2
